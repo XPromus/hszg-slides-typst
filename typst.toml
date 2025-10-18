@@ -1,0 +1,13 @@
+[package]
+name = "hszg-slides-typst"
+version = "0.0.1"
+entrypoint = "lib.typ"
+authors = ["XPromus (https://github.com/XPromus)"]
+license = "MIT"
+description = "Presentation template for the Hochschule Zittau/Görlitz"
+categories = ["presentation"]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "screenshots/screenshot.png"
